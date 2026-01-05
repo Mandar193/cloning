@@ -1,0 +1,13 @@
+body {
+  text-align: center;
+  background: #f0f0f0;
+}
+canvas {
+  background: green;
+  display: block;
+  margin: 0 auto;
+  border: 2px solid #222;
+}
+h1 {
+  color: #228B22;
+}
